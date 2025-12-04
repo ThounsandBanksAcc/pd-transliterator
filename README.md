@@ -198,7 +198,7 @@ composer test-coverage
 
 **Посетите нас: [https://perevody-deneg.ru](https://perevody-deneg.ru)**
 
-Для деловых запросов, партнерства или кастомной разработки свяжитесь с нами по адресу [info@perevody-deneg.ru](mailto:info@perevody-deneg.ru).
+Для деловых запросов, партнерства или кастомной разработки свяжитесь с нами по адресу [info@leadgid.ru](mailto:info@leadgid.ru).
 
 ## 🆘 Поддержка
 
