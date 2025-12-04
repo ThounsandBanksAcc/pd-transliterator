@@ -1,0 +1,49 @@
+{
+    "name": "perevody-deneg/transliterator",
+    "description": "Russian to Latin transliterator for PHP applications",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Perevody-Deneg.ru Team",
+            "email": "info@perevody-deneg.ru",
+            "homepage": "https://perevody-deneg.ru"
+        }
+    ],
+    "homepage": "https://perevody-deneg.ru",
+    "keywords": [
+        "transliteration",
+        "russian",
+        "latin",
+        "cyrillic",
+        "banking",
+        "transfers",
+        "international",
+        "php8.2"
+    ],
+    "require": {
+        "php": ">=8.2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PerevodyDeneg\\Transliterator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PerevodyDeneg\\Transliterator\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
